@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: configMap
+  name: configmap
 data:
   project: roboshop
   course: kubernetes
