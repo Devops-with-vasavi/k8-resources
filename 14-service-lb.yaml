@@ -16,20 +16,8 @@ spec:
     - protocol: TCP
       port: 80   #service port
       targetPort: 80   #container port
-
----
-
-apiVersion: v1
-kind: Pod
-metadata:
-  name: nginx
-  labels:
-    project: roboshop
-    tier: frontend
-    componant: frontend
-    environment: dev
-spec:
-  containers:
-    - name: nginx
-      image: nginx
       nodePort:30008
+
+
+
+      
