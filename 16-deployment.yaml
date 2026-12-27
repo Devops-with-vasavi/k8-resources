@@ -18,10 +18,10 @@ spec:
   template:
     metadata:
       labels:
-      project: roboshop
-      tier: frontend
-      component: frontend
-      purpose: deployment
+        project: roboshop
+        tier: frontend
+        component: frontend
+        purpose: deployment
     spec:
       containers:
       - name: nginx
